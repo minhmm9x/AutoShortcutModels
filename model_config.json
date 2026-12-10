@@ -1,0 +1,13 @@
+{
+  "modelId": "facebook/m2m100_418M",
+  "sourceURL": "https://huggingface.co/facebook/m2m100_418M",
+  "license": "MIT",
+  "commercialUse": true,
+  "publicRepo": "minhmm9x/AutoShortcutModels",
+  "releaseAssetName": "m2m100_418m_coreml.zip",
+  "defaultDownloadURL": "https://github.com/minhmm9x/AutoShortcutModels/releases/latest/download/m2m100_418m_coreml.zip",
+  "manifestRawURL": "https://raw.githubusercontent.com/minhmm9x/AutoShortcutModels/main/manifest.json",
+  "quantization": "int8_linear_symmetric",
+  "maxSrcLen": 128,
+  "maxDecLen": 128
+}

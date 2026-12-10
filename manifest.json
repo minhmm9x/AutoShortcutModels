@@ -1,0 +1,19 @@
+{
+  "modelId": "facebook/m2m100_418M",
+  "license": "MIT",
+  "sourceURL": "https://huggingface.co/facebook/m2m100_418M",
+  "maxSrcLen": 128,
+  "maxDecLen": 128,
+  "quantization": "int8_linear_symmetric",
+  "files": {
+    "tokenizer": "m2m100_tokenizer.json",
+    "encoder": "M2M100Encoder.mlpackage",
+    "decoder": "M2M100DecoderStep.mlpackage"
+  },
+  "totalUncompressedBytes": 622345150,
+  "downloadURL": "https://github.com/minhmm9x/AutoShortcutModels/releases/latest/download/m2m100_418m_coreml.zip",
+  "releaseTag": "m2m100-418m-v3",
+  "zipFileName": "m2m100_418m_coreml.zip",
+  "zipBytes": 580969755,
+  "zipSha256": "9c2b20231620d8e32cb5c65a954289e7efd79a2864142bcde74d66b7594ddf2a"
+}
