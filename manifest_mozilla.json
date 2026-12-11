@@ -1,0 +1,200 @@
+{
+  "modelId": "mozilla/firefox-translations",
+  "source": "Mozilla Firefox Translations (Official GCS Registry)",
+  "sourceBaseURL": "https://storage.googleapis.com/moz-fx-translations-data--303e-prod-translations-data",
+  "license": "MPL-2.0",
+  "releaseTag": "mozilla-translations",
+  "quantization": "int8_linear_symmetric",
+  "androidQuantization": "int8_dynamic_full",
+  "languages": {
+    "de": {
+      "languageCode": "de",
+      "displayName": "German",
+      "license": "MPL-2.0",
+      "coreml": {
+        "downloadURL": "https://github.com/minhmm9x/AutoShortcutModels/releases/download/mozilla-translations/moz_de_coreml.zip",
+        "zipFileName": "moz_de_coreml.zip",
+        "zipBytes": 100165602,
+        "zipSha256": "1d55bf037ab1495edba3b04a60df8388cf8994b701fc08518f2789e156ed36fa",
+        "totalUncompressedBytes": 116230120,
+        "quantization": "int8_linear_symmetric"
+      },
+      "onnx": {
+        "downloadURL": "https://github.com/minhmm9x/AutoShortcutModels/releases/download/mozilla-translations/moz_de_onnx.zip",
+        "zipFileName": "moz_de_onnx.zip",
+        "zipBytes": 102387481,
+        "zipSha256": "b41263658d3a7586558e1804720ae078ae7cd681503cc78de6814240b7fae15a",
+        "totalUncompressedBytes": 117727324,
+        "quantization": "int8_dynamic_full"
+      }
+    },
+    "es": {
+      "languageCode": "es",
+      "displayName": "Spanish",
+      "license": "MPL-2.0",
+      "coreml": {
+        "downloadURL": "https://github.com/minhmm9x/AutoShortcutModels/releases/download/mozilla-translations/moz_es_coreml.zip",
+        "zipFileName": "moz_es_coreml.zip",
+        "zipBytes": 101241116,
+        "zipSha256": "212f279f322a3ad64ed8c8cc4931291f8e7b624703062bf513611b4ac5542cfd",
+        "totalUncompressedBytes": 116253610,
+        "quantization": "int8_linear_symmetric"
+      },
+      "onnx": {
+        "downloadURL": "https://github.com/minhmm9x/AutoShortcutModels/releases/download/mozilla-translations/moz_es_onnx.zip",
+        "zipFileName": "moz_es_onnx.zip",
+        "zipBytes": 103343786,
+        "zipSha256": "d97c7f541d6029f6e6350b876dba74f9d1fc7786c3dbfea9136fa98fa255b3e3",
+        "totalUncompressedBytes": 117750814,
+        "quantization": "int8_dynamic_full"
+      }
+    },
+    "fr": {
+      "languageCode": "fr",
+      "displayName": "French",
+      "license": "MPL-2.0",
+      "coreml": {
+        "downloadURL": "https://github.com/minhmm9x/AutoShortcutModels/releases/download/mozilla-translations/moz_fr_coreml.zip",
+        "zipFileName": "moz_fr_coreml.zip",
+        "zipBytes": 101616112,
+        "zipSha256": "82f88e627586162ee1d321862dc26023a22b4042230648ef5b9781ccc78b57d4",
+        "totalUncompressedBytes": 116247870,
+        "quantization": "int8_linear_symmetric"
+      },
+      "onnx": {
+        "downloadURL": "https://github.com/minhmm9x/AutoShortcutModels/releases/download/mozilla-translations/moz_fr_onnx.zip",
+        "zipFileName": "moz_fr_onnx.zip",
+        "zipBytes": 103599434,
+        "zipSha256": "a4c54c97f32cbd2147232572c6862bf7224c1e46f671cc9a76e9369b76f08007",
+        "totalUncompressedBytes": 117745074,
+        "quantization": "int8_dynamic_full"
+      }
+    },
+    "ja": {
+      "languageCode": "ja",
+      "displayName": "Japanese",
+      "license": "MPL-2.0",
+      "coreml": {
+        "downloadURL": "https://github.com/minhmm9x/AutoShortcutModels/releases/download/mozilla-translations/moz_ja_coreml.zip",
+        "zipFileName": "moz_ja_coreml.zip",
+        "zipBytes": 177803379,
+        "zipSha256": "3062bbc4b770491fdf31c136334552b95f2bf4942a697a924b773042020a543c",
+        "totalUncompressedBytes": 205068571,
+        "quantization": "int8_linear_symmetric"
+      },
+      "onnx": {
+        "downloadURL": "https://github.com/minhmm9x/AutoShortcutModels/releases/download/mozilla-translations/moz_ja_onnx.zip",
+        "zipFileName": "moz_ja_onnx.zip",
+        "zipBytes": 181027305,
+        "zipSha256": "37f758ec9462bc78826b7e9c282d1d32012d5b8740a453a5011874d88eb9dbc5",
+        "totalUncompressedBytes": 206951938,
+        "quantization": "int8_dynamic_full"
+      }
+    },
+    "ko": {
+      "languageCode": "ko",
+      "displayName": "Korean",
+      "license": "MPL-2.0",
+      "coreml": {
+        "downloadURL": "https://github.com/minhmm9x/AutoShortcutModels/releases/download/mozilla-translations/moz_ko_coreml.zip",
+        "zipFileName": "moz_ko_coreml.zip",
+        "zipBytes": 160706786,
+        "zipSha256": "6eee127c7022189648902312a91e33acf2356f2151e469b56a8105e905a0088b",
+        "totalUncompressedBytes": 185385088,
+        "quantization": "int8_linear_symmetric"
+      },
+      "onnx": {
+        "downloadURL": "https://github.com/minhmm9x/AutoShortcutModels/releases/download/mozilla-translations/moz_ko_onnx.zip",
+        "zipFileName": "moz_ko_onnx.zip",
+        "zipBytes": 163158029,
+        "zipSha256": "8388e0ff9b564402fcde0a187691050b7af2a2b4bb94448a9e30bc6a3d91aa2c",
+        "totalUncompressedBytes": 187171702,
+        "quantization": "int8_dynamic_full"
+      }
+    },
+    "ru": {
+      "languageCode": "ru",
+      "displayName": "Russian",
+      "license": "MPL-2.0",
+      "coreml": {
+        "downloadURL": "https://github.com/minhmm9x/AutoShortcutModels/releases/download/mozilla-translations/moz_ru_coreml.zip",
+        "zipFileName": "moz_ru_coreml.zip",
+        "zipBytes": 116930223,
+        "zipSha256": "2c371593b20d5bd1d6887d7e813f55b3a8813d4d9c8cfdb441a2636a31f6f5f1",
+        "totalUncompressedBytes": 135448934,
+        "quantization": "int8_linear_symmetric"
+      },
+      "onnx": {
+        "downloadURL": "https://github.com/minhmm9x/AutoShortcutModels/releases/download/mozilla-translations/moz_ru_onnx.zip",
+        "zipFileName": "moz_ru_onnx.zip",
+        "zipBytes": 119738596,
+        "zipSha256": "9a60dc057569112f58a2bc1d2090f132ea91d4f1a6d55b88d46e4284e487a40d",
+        "totalUncompressedBytes": 137042891,
+        "quantization": "int8_dynamic_full"
+      }
+    },
+    "th": {
+      "languageCode": "th",
+      "displayName": "Thai",
+      "license": "MPL-2.0",
+      "coreml": {
+        "downloadURL": "https://github.com/minhmm9x/AutoShortcutModels/releases/download/mozilla-translations/moz_th_coreml.zip",
+        "zipFileName": "moz_th_coreml.zip",
+        "zipBytes": 100812321,
+        "zipSha256": "1298d4976d7354f2ea0e3f2216a05695eadea41072111db4aba3ba992113de11",
+        "totalUncompressedBytes": 116965416,
+        "quantization": "int8_linear_symmetric"
+      },
+      "onnx": {
+        "downloadURL": "https://github.com/minhmm9x/AutoShortcutModels/releases/download/mozilla-translations/moz_th_onnx.zip",
+        "zipFileName": "moz_th_onnx.zip",
+        "zipBytes": 102854959,
+        "zipSha256": "85b295d080c0bd3192f21b962c582395809f1fee55e384a3d54ac510630bbc0f",
+        "totalUncompressedBytes": 118462620,
+        "quantization": "int8_dynamic_full"
+      }
+    },
+    "vi": {
+      "languageCode": "vi",
+      "displayName": "Vietnamese",
+      "license": "MPL-2.0",
+      "coreml": {
+        "downloadURL": "https://github.com/minhmm9x/AutoShortcutModels/releases/download/mozilla-translations/moz_vi_coreml.zip",
+        "zipFileName": "moz_vi_coreml.zip",
+        "zipBytes": 82196607,
+        "zipSha256": "2c2a356a7e6b2d20533e78b6561db9891fa79ba650e9f6003cabda3f45f7990e",
+        "totalUncompressedBytes": 92684123,
+        "quantization": "int8_linear_symmetric"
+      },
+      "onnx": {
+        "downloadURL": "https://github.com/minhmm9x/AutoShortcutModels/releases/download/mozilla-translations/moz_vi_onnx.zip",
+        "zipFileName": "moz_vi_onnx.zip",
+        "zipBytes": 83598730,
+        "zipSha256": "92aa6686dec5e3a50067f2ca6700bbcd0d193992112d4d9e9f79d549e49a31c8",
+        "totalUncompressedBytes": 93983169,
+        "quantization": "int8_dynamic_full"
+      }
+    },
+    "zh": {
+      "languageCode": "zh",
+      "displayName": "Chinese",
+      "license": "MPL-2.0",
+      "coreml": {
+        "downloadURL": "https://github.com/minhmm9x/AutoShortcutModels/releases/download/mozilla-translations/moz_zh_coreml.zip",
+        "zipFileName": "moz_zh_coreml.zip",
+        "zipBytes": 178679233,
+        "zipSha256": "b84dd407d5431dbc427c1f215569548dbc5c39e6a7f5cfebf877c080714d2286",
+        "totalUncompressedBytes": 204940181,
+        "quantization": "int8_linear_symmetric"
+      },
+      "onnx": {
+        "downloadURL": "https://github.com/minhmm9x/AutoShortcutModels/releases/download/mozilla-translations/moz_zh_onnx.zip",
+        "zipFileName": "moz_zh_onnx.zip",
+        "zipBytes": 181714540,
+        "zipSha256": "13dc51c422e91d4f86ec7d8521f5d8bdbb771b32d39ed917f4cba1a5d3937e5f",
+        "totalUncompressedBytes": 206823548,
+        "quantization": "int8_dynamic_full"
+      }
+    }
+  }
+}

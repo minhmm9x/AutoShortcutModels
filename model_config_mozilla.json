@@ -1,0 +1,170 @@
+{
+  "modelId": "mozilla/firefox-translations",
+  "source": "Mozilla Firefox Translations (Official GCS Registry)",
+  "sourceBaseURL": "https://storage.googleapis.com/moz-fx-translations-data--303e-prod-translations-data",
+  "registryURL": "https://storage.googleapis.com/moz-fx-translations-data--303e-prod-translations-data/db/models.json",
+  "license": "MPL-2.0",
+  "commercialUse": true,
+  "publicRepo": "minhmm9x/AutoShortcutModels",
+  "releaseTag": "mozilla-translations",
+  "manifestRawURL": "https://raw.githubusercontent.com/minhmm9x/AutoShortcutModels/main/manifest_mozilla.json",
+  "quantization": "int8_linear_symmetric",
+  "androidQuantization": "int8_dynamic_full",
+  "maxSrcLen": 128,
+  "maxDecLen": 128,
+  "languages": {
+    "vi": {
+      "displayName": "Vietnamese",
+      "en_to_lang": {
+        "pair": "en-vi",
+        "prefix": "models/en-vi/test_prompsit_Ep8JhBQ3QRizDT91JVy8KQ/student-finetuned",
+        "weightsFile": "final.model.npz.best-chrf.npz",
+        "srcVocab": "vocab.en.spm",
+        "trgVocab": "vocab.vi.spm"
+      },
+      "lang_to_en": {
+        "pair": "vi-en",
+        "prefix": "models/vi-en/spring-2024_Nc0SHbrgQaiFt4_FmKBXOA/student-finetuned",
+        "weightsFile": "final.model.npz.best-chrf.npz",
+        "srcVocab": "vocab.spm",
+        "trgVocab": "vocab.spm"
+      }
+    },
+    "ja": {
+      "displayName": "Japanese",
+      "en_to_lang": {
+        "pair": "en-ja",
+        "prefix": "models/en-ja/cjk_split_vocabs_no_hplt_lr0002_GOw3mqKQQMOYdiWtjay4wA/student-finetuned",
+        "weightsFile": "final.model.npz.best-chrf.npz",
+        "srcVocab": "vocab.en.spm",
+        "trgVocab": "vocab.ja.spm"
+      },
+      "lang_to_en": {
+        "pair": "ja-en",
+        "prefix": "models/ja-en/cjk_icu_base_U4VUAW3STh-bF0Sr-dX69g/student-finetuned",
+        "weightsFile": "final.model.npz.best-chrf.npz",
+        "srcVocab": "vocab.spm",
+        "trgVocab": "vocab.spm"
+      }
+    },
+    "ko": {
+      "displayName": "Korean",
+      "en_to_lang": {
+        "pair": "en-ko",
+        "prefix": "models/en-ko/cjk_retrain_base-memory_GP50C3MpQ9apCWZOW-f3PA/student-finetuned",
+        "weightsFile": "final.model.npz.best-chrf.npz",
+        "srcVocab": "vocab.en.spm",
+        "trgVocab": "vocab.ko.spm"
+      },
+      "lang_to_en": {
+        "pair": "ko-en",
+        "prefix": "models/ko-en/cjk_icu_base_BnKgBdd0Rzq87oUYN3L9-A/student-finetuned",
+        "weightsFile": "final.model.npz.best-chrf.npz",
+        "srcVocab": "vocab.spm",
+        "trgVocab": "vocab.spm"
+      }
+    },
+    "zh": {
+      "displayName": "Chinese",
+      "en_to_lang": {
+        "pair": "en-zh",
+        "prefix": "models/en-zh/cjk_split_vocab_e3B-g-FeQSyTW33DUj2Btw/student-finetuned",
+        "weightsFile": "final.model.npz.best-chrf.npz",
+        "srcVocab": "vocab.en.spm",
+        "trgVocab": "vocab.zh.spm"
+      },
+      "lang_to_en": {
+        "pair": "zh-en",
+        "prefix": "models/zh-en/cjk_icu_base_LQeOIbF7Sbq3XA8lsRPotw/student-finetuned",
+        "weightsFile": "final.model.npz.best-chrf.npz",
+        "srcVocab": "vocab.spm",
+        "trgVocab": "vocab.spm"
+      }
+    },
+    "fr": {
+      "displayName": "French",
+      "en_to_lang": {
+        "pair": "en-fr",
+        "prefix": "models/en-fr/retrain_hr_NLIxDbE1TBGyOTI-zwZagw/student-finetuned",
+        "weightsFile": "final.model.npz.best-chrf.npz",
+        "srcVocab": "vocab.en.spm",
+        "trgVocab": "vocab.fr.spm"
+      },
+      "lang_to_en": {
+        "pair": "fr-en",
+        "prefix": "models/fr-en/retrain_hr_YJF8DPvTTn-ESLFnGkZcKA/student-finetuned",
+        "weightsFile": "final.model.npz.best-chrf.npz",
+        "srcVocab": "vocab.fr.spm",
+        "trgVocab": "vocab.en.spm"
+      }
+    },
+    "de": {
+      "displayName": "German",
+      "en_to_lang": {
+        "pair": "en-de",
+        "prefix": "models/en-de/retrain_hr_fix_names_SCgGhxUPQ2WAECHLRtzrMg/student-finetuned",
+        "weightsFile": "final.model.npz.best-chrf.npz",
+        "srcVocab": "vocab.en.spm",
+        "trgVocab": "vocab.de.spm"
+      },
+      "lang_to_en": {
+        "pair": "de-en",
+        "prefix": "models/de-en/retrain_hr2_WZOW24i4QJmIib61LeHfwg/student-finetuned",
+        "weightsFile": "final.model.npz.best-chrf.npz",
+        "srcVocab": "vocab.de.spm",
+        "trgVocab": "vocab.en.spm"
+      }
+    },
+    "es": {
+      "displayName": "Spanish",
+      "en_to_lang": {
+        "pair": "en-es",
+        "prefix": "models/en-es/retrain_hr_fix_names_CUAEXUHoQum_cFqh-ZAryw/student-finetuned",
+        "weightsFile": "final.model.npz.best-chrf.npz",
+        "srcVocab": "vocab.en.spm",
+        "trgVocab": "vocab.es.spm"
+      },
+      "lang_to_en": {
+        "pair": "es-en",
+        "prefix": "models/es-en/retrain_hr_HbNjJ60BTwmVTbhfFxuduA/student-finetuned",
+        "weightsFile": "final.model.npz.best-chrf.npz",
+        "srcVocab": "vocab.es.spm",
+        "trgVocab": "vocab.en.spm"
+      }
+    },
+    "ru": {
+      "displayName": "Russian",
+      "en_to_lang": {
+        "pair": "en-ru",
+        "prefix": "models/en-ru/student_base_AYqN3ysXRp2EGkEqeaA5Rg/student-finetuned",
+        "weightsFile": "final.model.npz.best-chrf.npz",
+        "srcVocab": "vocab.spm",
+        "trgVocab": "vocab.spm"
+      },
+      "lang_to_en": {
+        "pair": "ru-en",
+        "prefix": "models/ru-en/next26_RSpwfHrcSUC_rKTnhOEXzw/student-finetuned",
+        "weightsFile": "final.model.npz.best-chrf.npz",
+        "srcVocab": "vocab.ru.spm",
+        "trgVocab": "vocab.en.spm"
+      }
+    },
+    "th": {
+      "displayName": "Thai",
+      "en_to_lang": {
+        "pair": "en-th",
+        "prefix": "models/en-th/new-opuscleaner-en-th-onestage-topk10_WIvJuHhrSyiXLtJBJOUrsA/student-finetuned",
+        "weightsFile": "final.model.npz.best-chrf.npz",
+        "srcVocab": "vocab.en.spm",
+        "trgVocab": "vocab.th.spm"
+      },
+      "lang_to_en": {
+        "pair": "th-en",
+        "prefix": "models/th-en/new-opuscleaner-en-th_aIiNAAZbRny4ODcYGOMlEA/student-finetuned",
+        "weightsFile": "final.model.npz.best-chrf.npz",
+        "srcVocab": "vocab.th.spm",
+        "trgVocab": "vocab.en.spm"
+      }
+    }
+  }
+}
