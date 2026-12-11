@@ -5,6 +5,12 @@
   "maxSrcLen": 128,
   "maxDecLen": 128,
   "quantization": "int8_linear_symmetric",
+  "quantizationDetails": {
+    "linearAndGather": "int8 linear_symmetric per_channel",
+    "weightThreshold": 128,
+    "encoder": {},
+    "decoder": {}
+  },
   "files": {
     "tokenizer": "m2m100_tokenizer.json",
     "encoder": "M2M100Encoder.mlpackage",
@@ -12,18 +18,32 @@
   },
   "totalUncompressedBytes": 622345150,
   "downloadURL": "https://github.com/minhmm9x/AutoShortcutModels/releases/latest/download/m2m100_418m_coreml.zip",
-  "releaseTag": "m2m100-418m-v4",
+  "releaseTag": "m2m100-418m-v5",
   "zipFileName": "m2m100_418m_coreml.zip",
-  "zipBytes": 580969758,
-  "zipSha256": "9bc1da574fed123902d11921a49b338d0322d60ff2d6d1b832e5e656a10476c1",
+  "zipBytes": 579614514,
+  "zipSha256": "70097ce55d3e1984a4acf2a91c171667aa26909d40b7ed648a013866e85a30b3",
   "androidDownloadURL": "https://github.com/minhmm9x/AutoShortcutModels/releases/latest/download/m2m100_418m_onnx.zip",
   "androidZipFileName": "m2m100_418m_onnx.zip",
-  "androidZipBytes": 643322147,
-  "androidZipSha256": "ae8af0c12d4da9afe91cb494761c8a6e04f4b3b6a71f7ad8211e6b410c6bc1c8",
+  "androidZipBytes": 702356252,
+  "androidZipSha256": "a9db2b686406b0614a7033e2306c3386e7f5d7ab6db47928bf2d21f10aa41267",
   "androidFiles": {
     "tokenizer": "m2m100_tokenizer.json",
     "encoder": "m2m100_encoder.onnx",
     "decoder": "m2m100_decoder_step.onnx"
   },
-  "androidQuantization": "int8_dynamic"
+  "androidQuantization": "int8_dynamic_full",
+  "androidQuantizationDetails": {
+    "linearMatMul": "QInt8 per_channel",
+    "embeddings": "int8 per_row symmetric",
+    "encoder": {
+      "totalInitializerBytes": 310237640,
+      "int8Bytes": 308533248,
+      "int8Ratio": 0.9945
+    },
+    "decoder": {
+      "totalInitializerBytes": 442114040,
+      "int8Bytes": 439848048,
+      "int8Ratio": 0.9949
+    }
+  }
 }
