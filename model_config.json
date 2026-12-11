@@ -6,8 +6,11 @@
   "publicRepo": "minhmm9x/AutoShortcutModels",
   "releaseAssetName": "m2m100_418m_coreml.zip",
   "defaultDownloadURL": "https://github.com/minhmm9x/AutoShortcutModels/releases/latest/download/m2m100_418m_coreml.zip",
+  "androidReleaseAssetName": "m2m100_418m_onnx.zip",
+  "androidDefaultDownloadURL": "https://github.com/minhmm9x/AutoShortcutModels/releases/latest/download/m2m100_418m_onnx.zip",
   "manifestRawURL": "https://raw.githubusercontent.com/minhmm9x/AutoShortcutModels/main/manifest.json",
   "quantization": "int8_linear_symmetric",
+  "androidQuantization": "int8_dynamic",
   "maxSrcLen": 128,
   "maxDecLen": 128
 }
