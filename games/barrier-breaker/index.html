@@ -741,10 +741,22 @@ function draw(){
         sprite(s.kind==='nurse'?'npc0':s.modelName,s.x,s.yFrac*H,s.kind==='shop'||s.kind==='clinic'?125:75);
         if(!s.kind.startsWith('npc'))badge(s.title,s.x,s.yFrac*H-143,145);
     }
-    for(const p of map.portals){
-        oval(p.x,p.yFrac*H-47,34,53,'#46edffb0');oval(p.x,p.yFrac*H-47,26,46,'#4a46b6');
-        text('➜',p.x,p.yFrac*H-45,34);badge(p.title,p.x,p.yFrac*H-124,190);
-    }
+    map.portals.forEach((p,index)=>{
+        const hub=p.opensMapPicker,y=p.yFrac*H;
+        ctx.save();ctx.translate(p.x,y);ctx.scale(100,100);
+        oval(0,-.03,.39,.06,'#525c7a');
+        for(const side of [-1,1])rect(side*.28-.06,-.81,.12,.76,'#6b759e',.03);
+        rect(-.37,-.89,.74,.12,'#5c668f',.03);
+        oval(0,-.95,.095,.095,hub?'#ffc73d':'#57ebff');
+        ctx.translate(0,-.44);ctx.rotate(time*2.4*(index%2?1:-1));
+        oval(0,0,.221,.3068,hub?'#d185ff7a':'#38d6ff7a');
+        for(let i=0;i<8;i++){
+            const angle=i*Math.PI/4;
+            ctx.save();ctx.translate(Math.cos(angle)*.26,Math.sin(angle)*.34);ctx.rotate(angle);
+            rect(-.06,-.04,.12,.08,hub?'#ebadffd6':'#38e0ffd6',.025);ctx.restore();
+        }
+        ctx.restore();text(p.title,p.x,y-104,12);
+    });
     for(const m of monsters){
         oval(m.x,m.y,25,21,'#80df6e');oval(m.x-12,m.y-16,8,9,'white');oval(m.x+12,m.y-16,8,9,'white');
         text(m.letter,m.x,m.y,21,'#183447');rect(m.x-24,m.y-34,48*m.hp/m.max,5,'#ff6658');
@@ -884,7 +896,8 @@ function modelAtlas(){
                 const px=x+a[0],py=y+a[1],pz=z+a[2],depth=pz*co-px*si;
                 const pos=[px*co+pz*si,py*cp-depth*sp,depth*cp+py*sp];
                 for(let j=0;j<3;j++){min[j]=Math.min(min[j],pos[j]);max[j]=Math.max(max[j],pos[j])}
-                verts.push(...pos,(c>>16)*light/255,((c>>8)&255)*light/255,(c&255)*light/255);
+                const highlight=assets.kart ? .58*Math.pow(Math.max(0,-.32*n[0]+.64*n[1]+.695*n[2]),22):0;
+                verts.push(...pos,(c>>16)*light/255+highlight,((c>>8)&255)*light/255+highlight,(c&255)*light/255+highlight);
             }
         }
         const width=max[0]-min[0],height=max[1]-min[1],span=Math.max(width,height)*1.02;
@@ -930,17 +943,41 @@ function terrainPatterns(){
 }
 function backdrop(){
     if(map.isIndoorHospital){
-        rect(0,0,W,H,'#fffcf4');
-        rect(0,0,W,80,'#bae7e5');
-        rect(0,H*.64,W,H*.36,'#97f0df');
-        for(const x of [180,550,1100,1540]){
-            for(let i=0;i<4;i++)rect(x-cam+i%2*62,H*.4+Math.floor(i/2)*53,58,49,'#78c0ce');
+        // Swift room coordinates are centred on the floor at 100 points per metre.
+        const floor=H*map.islands[0].level;
+        rect(0,0,W,H,'#e3f7f4');
+        ctx.save();ctx.translate(950-cam,floor);
+        const box=(x,y,w,h,color,r=0)=>rect(x-w/2,-y-h/2,w,h,color,r);
+        box(0,220,1960,460,'white');
+        box(0,42,1960,92,'#97f9e5');
+        box(0,90,1960,8,'#dcfffa');
+        box(0,445,1960,18,'#f4ffff');
+        box(0,432,1960,14,'#75d7cf');
+        for(let x=-750;x<=750;x+=250)box(x,434,65,7,'#fff5c9');
+        for(const x of [-580,-340,340,580,790]){
+            box(x,205,122,102,'#81cbd9',2);
+            box(x,205,5,104,'white');box(x,205,124,5,'white');
         }
-        rect(927-cam,H*.37,94,28,'#d51b27');rect(960-cam,H*.37-33,28,94,'#d51b27');
-        for(const x of [480,650,1140,1310]){
-            rect(x-cam,H*.78-32,145,24,'white',8);
-            for(const side of [0,136])rect(x-cam+side,H*.78-67,9,67,'#9fada9');
+        box(0,238,22,68,'#df2029');box(0,238,68,22,'#df2029');
+        box(0,32,195,64,'#83f9ed');box(0,67,206,8,'#60b7b4');
+        box(54,76,5,16,'#446478');box(54,88,36,24,'#295777');
+        box(155,74,88,148,'white');
+        for(let i=0;i<3;i++)box(155,42+36*i,72,24,'#81cbd9');
+        for(const x of [-450,-260,470]){
+            box(x,22,118,20,'#95aaaa',2);
+            box(x-56,34,10,56,'#fff4c9',2);
+            box(x,36,112,14,'white',4);
+            box(x+18,37,72,15,'#d9eeff',3);
+            box(x-38,46,26,10,'#fff9e9',4);
+            box(x-64,58,3,116,'#829ea1');
+            box(x-60,102,10,15,'#d3fcff',2);
+            box(x+80,78,4,148,'#c6e6ec');
         }
+        for(const x of [-680,-130,680]){
+            box(x,26,84,10,'#58bcb1');
+            for(const side of [-32,32])box(x+side,12,4,24,'#709c94');
+        }
+        ctx.restore();
         return;
     }
     const phase=(time/90+([0,0,.43,.65][map.id]))%1;
@@ -997,7 +1034,7 @@ function drawIsland(a){
         const rim=run.map(([x,y])=>[x,y]),base=run.map(([x,,b])=>[x,b]).reverse();
         poly([...rim,...base],patterns['rock'+variant]||'#d89d66');
         poly([...rim,...base],'#ffe3b65e');
-        poly([...rim,...rim.map(([x,y])=>[x,y+21]).reverse()],patterns['turf'+variant]||'#8aba4f');
+        poly([...rim,...rim.map(([x,y])=>[x,y+21]).reverse()],map.isIndoorHospital?'white':patterns['turf'+variant]||'#8aba4f');
         poly([...rim,...rim.map(([x,y])=>[x,y+5]).reverse()],'#ffffff88');
         run=[];
     }
